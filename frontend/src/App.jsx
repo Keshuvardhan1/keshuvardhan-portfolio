@@ -19,7 +19,7 @@ function App() {
   }, []);
 
   return (
-    <>
+    <div className="relative w-full overflow-x-hidden">
       <Background />
       <Navbar />
       <main>
@@ -32,7 +32,7 @@ function App() {
       </main>
       <Footer />
       <ScrollToTop />
-    </>
+    </div>
   );
 }
 
