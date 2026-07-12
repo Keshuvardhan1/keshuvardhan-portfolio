@@ -21,7 +21,7 @@ export default function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-4 pt-6">
-            <a href="/Keshuvardhan_Vuddanti_Resume.pdf" download className="group relative flex h-12 md:h-14 items-center justify-center gap-2 rounded-xl bg-sky-500 px-8 font-bold text-white tracking-wide shadow-[0_0_20px_rgba(14,165,233,0.3)] transition-all duration-300 hover:-translate-y-1 hover:bg-sky-400 w-full sm:w-auto">
+            <a href="https://drive.google.com/file/d/10o_IClAnOhzlD2XVUA8225Zqy4VuzcMW/view?usp=sharing" download className="group relative flex h-12 md:h-14 items-center justify-center gap-2 rounded-xl bg-sky-500 px-8 font-bold text-white tracking-wide shadow-[0_0_20px_rgba(14,165,233,0.3)] transition-all duration-300 hover:-translate-y-1 hover:bg-sky-400 w-full sm:w-auto">
               <span>Download Resume</span>
               <i className="fas fa-download text-sm transition-transform duration-300 group-hover:translate-y-1"></i>
             </a>
